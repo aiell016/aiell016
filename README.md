@@ -4,8 +4,8 @@
 
 | Section | Featured projects |
 | --- | --- |
-| Web apps & sites | [Care Finder](https://github.com/aiell016/carefinder) · [Personal portfolio](https://github.com/aiell016/tonyaielloio) |
-| Games & tools | [Rimshift Arcade](https://github.com/aiell016/rimshift-arcade) · [FFXI Clock](https://github.com/aiell016/FFXI-Clock) |
+| Web apps & sites | [Personal portfolio](https://github.com/aiell016/tonyaielloio) |
+| Games & tools | [Still Matter Arcade](https://stillmatterarcade.com/) · [FFXI Clock](https://github.com/aiell016/FFXI-Clock) |
 | Teaching & labs | [Arcade for Java](https://github.com/aiell016/msarcade-java) · [Arcade for the web](https://github.com/aiell016/msarcade-web) · [TURN relay lab](https://github.com/aiell016/turn-classroom-lab) |
 
 <!--
