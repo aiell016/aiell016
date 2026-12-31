@@ -4,7 +4,7 @@
 
 | Section | Featured projects |
 | --- | --- |
-| Web apps & sites | [Personal portfolio](https://github.com/aiell016/tonyaielloio) |
+| Web apps & sites | [Personal portfolio](https://tony.aiello.io/) |
 | Games & tools | [Still Matter Arcade](https://stillmatterarcade.com/) · [FFXI Clock](https://github.com/aiell016/FFXI-Clock) |
 | Teaching & labs | [Arcade for Java](https://github.com/aiell016/msarcade-java) · [Arcade for the web](https://github.com/aiell016/msarcade-web) · [TURN relay lab](https://github.com/aiell016/turn-classroom-lab) |
 
